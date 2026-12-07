@@ -1,0 +1,10 @@
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node (2ª etapa, se usar Node/Express)
+node_modules/
+npm-debug.log*
+.env
